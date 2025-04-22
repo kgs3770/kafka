@@ -23,5 +23,3 @@ try:
 except KeyboardInterrupt:
     c.close()
 
-print('--end--')
-
